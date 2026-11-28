@@ -1,7 +1,7 @@
 cask "noren" do
   # `make publish VERSION=x` in Noren's repo sets the version and checksum.
-  version "0.1.0"
-  sha256 "108e929b6bfe3e0c7c45d281e484edf857028691feb70620e2a2a89fe5064fe3"
+  version "0.1.1"
+  sha256 "fe43b47603ac092f842f32a50523f9f78075bc1042d0ac95eba85eaa75f258e0"
 
   url "https://www.mavili.dev/noren/download/Noren-#{version}.dmg"
   name "Noren"
